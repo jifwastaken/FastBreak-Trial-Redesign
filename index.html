@@ -1,0 +1,128 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="theme-color" content="#ffffff">
+  <meta name="description" content="Cindy’s Fast Break is a family-run breakfast and lunch diner in Toms River, New Jersey. Explore the menu and plan your visit.">
+  <title>Cindy’s Fast Break | Toms River Diner</title>
+  <link rel="stylesheet" href="styles.css">
+  <script src="app.js" defer></script>
+</head>
+<body>
+  <a class="skip-link" href="#main">Skip to content</a>
+  <header class="site-header">
+    <div class="header-inner wrap">
+      <a class="brand" href="#home" aria-label="Cindy’s Fast Break home">
+        <img class="brand-logo" src="assets/original-logo.avif" alt="Cindy’s Fast Break logo" width="92" height="82">
+      </a>
+      <button class="nav-toggle" aria-expanded="false" aria-controls="main-nav">Menu <span aria-hidden="true">☰</span></button>
+      <nav id="main-nav" class="main-nav" aria-label="Main navigation">
+        <a href="#menu">Our menu</a>
+        <a href="#story">Our story</a>
+        <a href="#visit">Visit us</a>
+        <a class="nav-call" href="tel:+17325731100"><svg class="icon" aria-hidden="true"><use href="#phone"/></svg> Call us</a>
+      </nav>
+    </div>
+  </header>
+  <main id="main">
+    <section id="home" class="hero">
+      <div class="hero-inner wrap">
+        <div class="hero-copy">
+          <p class="eyebrow"><span class="eyebrow-line"></span> Toms River, New Jersey</p>
+          <h1>Good food.<br>Great <em>mornings.</em></h1>
+          <p class="hero-description">A family-run diner serving up breakfast and lunch with heart. Pull up a seat at Fast Break.</p>
+          <div class="hero-actions">
+            <a class="button button-primary" href="#menu">Explore the menu <svg class="icon" aria-hidden="true"><use href="#arrow"/></svg></a>
+            <a class="button button-outline" href="#visit">Plan your visit</a>
+          </div>
+        </div>
+        <div class="hero-visual">
+          <div class="photo-frame"><img src="assets/diner-special.avif" alt="A breakfast plate at Fast Break" fetchpriority="high"></div>
+          <div class="daily-stamp" aria-label="Open daily, 7 AM to 2 PM">
+            <span>OPEN DAILY</span><strong>7–2</strong><small>AM TO PM</small>
+          </div>
+        </div>
+      </div>
+      <div class="checker" aria-hidden="true"></div>
+    </section>
+    <section class="quick-info" aria-label="Restaurant essentials">
+      <div class="info-grid wrap">
+        <div class="info-item"><span class="info-icon"><svg class="icon" aria-hidden="true"><use href="#clock"/></svg></span><div><span class="info-label">Hours</span><strong>Daily · 7 AM–2 PM</strong></div></div>
+        <a class="info-item" href="https://www.google.com/maps/search/?api=1&amp;query=1635+NJ-37+Toms+River+NJ+08753" target="_blank" rel="noopener"><span class="info-icon"><svg class="icon" aria-hidden="true"><use href="#pin"/></svg></span><div><span class="info-label">Find us</span><strong>1635 NJ-37, Toms River</strong></div></a>
+        <a class="info-item" href="tel:+17325731100"><span class="info-icon"><svg class="icon" aria-hidden="true"><use href="#phone"/></svg></span><div><span class="info-label">Call the diner</span><strong>(732) 573-1100</strong></div></a>
+      </div>
+    </section>
+    <section id="menu" class="menu-section section-pad">
+      <div class="wrap">
+        <div class="section-heading">
+          <div><p class="eyebrow"><span class="eyebrow-line"></span> From our kitchen</p><h2>Find your favorite.</h2></div>
+          <a class="text-link" href="https://www.eatatfastbreak.com/_files/ugd/b9464a_0437dc5744ee4d7c905da126ee858b3b.pdf" target="_blank" rel="noopener">View full menu (PDF) <svg class="icon" aria-hidden="true"><use href="#external"/></svg></a>
+        </div>
+        <div class="menu-grid">
+          <article class="menu-card">
+            <div class="illustration breakfast"><svg viewBox="0 0 260 150" aria-hidden="true"><ellipse cx="130" cy="112" rx="82" ry="23" fill="#fbf0d8" stroke="#23485e" stroke-width="2"/><ellipse cx="130" cy="108" rx="68" ry="16" fill="none" stroke="#23485e" stroke-width="1.5"/><g fill="#d88c45" stroke="#754329" stroke-width="2"><path d="M79 90q0-13 51-16t51 16v12q-3 13-51 15t-51-15z"/><path d="M79 76q0-13 51-16t51 16v12q-4 13-51 15t-51-15z"/><path d="M79 63q0-13 51-16t51 16v11q-4 13-51 15t-51-15z"/><ellipse cx="130" cy="62" rx="51" ry="15" fill="#e9a85c"/></g><path d="M104 55q21-10 48 0l-9 7-15 2-8 11-7-2 2-12z" fill="#a85d31"/><path d="m120 48 19-3 9 7-19 4z" fill="#f8db79" stroke="#754329" stroke-width="1.5"/></svg></div>
+            <div class="card-copy"><span class="card-index">01 / BREAKFAST</span><h3>From the griddle</h3><p>Fluffy buttermilk pancakes and our signature breakfast sandwich.</p></div>
+          </article>
+          <article class="menu-card">
+            <div class="illustration lunch"><svg viewBox="0 0 260 150" aria-hidden="true"><ellipse cx="130" cy="115" rx="81" ry="21" fill="#fbf0d8" stroke="#23485e" stroke-width="2"/><path d="M75 91q54-19 110 0l-5 15q-50 18-100-1z" fill="#db944d" stroke="#754329" stroke-width="2"/><path d="m75 88 14-8 16 4 14-8 18 7 16-6 15 8 17-1-7 12-19 1-15 6-15-5-17 5-14-6-17 2z" fill="#6e9b62" stroke="#23485e" stroke-width="2"/><path d="M77 79q52-17 106 0l-4 10q-50 18-101-1z" fill="#a75135" stroke="#754329" stroke-width="2"/><path d="M75 76q4-36 54-38t56 38q-6 14-55 15t-55-15z" fill="#e4a25a" stroke="#754329" stroke-width="2"/><g fill="#fbdf9f"><ellipse cx="106" cy="55" rx="4" ry="1.5"/><ellipse cx="135" cy="49" rx="4" ry="1.5"/><ellipse cx="151" cy="59" rx="4" ry="1.5"/><ellipse cx="123" cy="67" rx="4" ry="1.5"/></g></svg></div>
+            <div class="card-copy"><span class="card-index">02 / LUNCH</span><h3>Diner classics</h3><p>Comfort-food favorites, from sloppy joes to satisfying lunch plates.</p></div>
+          </article>
+          <article class="menu-card">
+            <div class="illustration drinks"><svg viewBox="0 0 260 150" aria-hidden="true"><ellipse cx="128" cy="116" rx="68" ry="16" fill="#fbf0d8" stroke="#23485e" stroke-width="2"/><path d="M158 62q32-5 32 16t-33 20" fill="none" stroke="#23485e" stroke-width="8"/><path d="M158 62q32-5 32 16t-33 20" fill="none" stroke="#f5e7c6" stroke-width="4"/><path d="M85 59h78l-8 40q-7 16-31 17t-32-17z" fill="#f8e8c6" stroke="#23485e" stroke-width="2"/><ellipse cx="124" cy="59" rx="39" ry="10" fill="#754329" stroke="#23485e" stroke-width="2"/><path d="M109 43q-9-9 0-17t0-14m18 31q-9-9 0-17t0-14m18 31q-9-9 0-17t0-14" fill="none" stroke="#23485e" stroke-width="2" stroke-linecap="round"/></svg></div>
+            <div class="card-copy"><span class="card-index">03 / DRINKS</span><h3>Pour a cup</h3><p>Locally roasted coffee and fresh juices to round out your meal.</p></div>
+          </article>
+        </div>
+        <p class="menu-note">Vegetarian and gluten-free options are available. Please ask our staff for details.</p>
+      </div>
+    </section>
+    <section id="story" class="story-section section-pad">
+      <div class="story-grid wrap">
+        <div class="story-photo"><img src="assets/restaurant.avif" alt="A view of the Fast Break diner" loading="lazy"></div>
+        <div class="story-copy"><p class="eyebrow"><span class="eyebrow-line"></span> Our story</p><h2>Family at the heart.</h2>
+          <p>Fast Break’s 1950s Googie-style building has long been home to a family bakery and restaurant. For Cindy, diners have always been part of the family.</p>
+          <p>Today, she and her kids serve food the way they would at home, with fresh ingredients, familiar favorites, and a warm welcome.</p>
+          <span class="signature">— Cindy</span>
+        </div>
+      </div>
+    </section>
+    <section class="gallery-section section-pad" aria-labelledby="gallery-title">
+      <div class="wrap">
+        <p class="eyebrow"><span class="eyebrow-line"></span> Inside Fast Break</p>
+        <h2 id="gallery-title">Around the diner.</h2>
+        <div class="gallery-grid">
+          <button class="gallery-tile" data-photo="0" aria-label="Enlarge diner photo 1"><img src="assets/gallery-one.avif" alt="Fast Break gallery photo 1" loading="lazy"></button>
+          <button class="gallery-tile" data-photo="1" aria-label="Enlarge diner photo 2"><img src="assets/gallery-two.avif" alt="Fast Break gallery photo 2" loading="lazy"></button>
+          <button class="gallery-tile" data-photo="2" aria-label="Enlarge diner photo 3"><img src="assets/gallery-three.avif" alt="Fast Break gallery photo 3" loading="lazy"></button>
+        </div>
+      </div>
+    </section>
+    <section class="review-section" aria-label="Customer review">
+      <div class="review-inner wrap"><span class="quote-mark" aria-hidden="true">“</span><blockquote>Family owned for years. Great staff and food to match. A true comfort food staple before heading to the beach.</blockquote><p>Customer review</p></div>
+    </section>
+    <section id="visit" class="visit-section section-pad">
+      <div class="visit-grid wrap">
+        <div><p class="eyebrow"><span class="eyebrow-line"></span> Come on in</p><h2>Visit Fast Break.</h2>
+          <p>We’re here for breakfast and lunch every day.</p>
+          <div class="visit-details"><p><strong>Address</strong><br>1635 NJ-37, Toms River, NJ 08753</p><p><strong>Hours</strong><br>Daily, 7 AM–2 PM</p><p><strong>Contact</strong><br><a href="tel:+17325731100">(732) 573-1100</a><br><a href="mailto:FastBreakDiner@gmail.com">FastBreakDiner@gmail.com</a></p></div>
+          <a class="button button-primary" href="https://www.google.com/maps/search/?api=1&amp;query=1635+NJ-37+Toms+River+NJ+08753" target="_blank" rel="noopener">Get directions <svg class="icon" aria-hidden="true"><use href="#external"/></svg></a>
+        </div>
+        <img class="visit-photo" src="assets/visit.avif" alt="Fast Break restaurant" loading="lazy">
+      </div>
+    </section>
+  </main>
+  <dialog id="photo-dialog" aria-label="Diner photo viewer">
+    <button class="dialog-close" aria-label="Close photo viewer">×</button>
+    <img id="dialog-photo" alt="">
+    <div class="dialog-controls"><button id="previous-photo">← Previous</button><span id="photo-count" aria-live="polite"></span><button id="next-photo">Next →</button></div>
+  </dialog>
+  <footer class="site-footer"><div class="wrap footer-inner"><span>© <span id="year">2026</span> Cindy’s Fast Break</span><div><a href="https://www.facebook.com/CindysFastBreak/" target="_blank" rel="noopener">Facebook</a><a href="https://www.instagram.com/cindys_fastbreak/" target="_blank" rel="noopener">Instagram</a><a href="#home">Back to top ↑</a></div></div></footer>
+  <svg class="svg-defs" xmlns="http://www.w3.org/2000/svg" aria-hidden="true">
+    <symbol id="phone" viewBox="0 0 24 24"><path d="M7 3 4 5c-2 3 2 10 6 14s10 4 11 1l1-3-6-3-2 3c-3-1-6-4-7-7l3-2z"/></symbol>
+    <symbol id="clock" viewBox="0 0 24 24"><circle cx="12" cy="12" r="9"/><path d="M12 6v6l4 3"/></symbol>
+    <symbol id="pin" viewBox="0 0 24 24"><path d="M20 10c0 5-8 12-8 12S4 15 4 10a8 8 0 1 1 16 0z"/><circle cx="12" cy="10" r="2.5"/></symbol>
+    <symbol id="arrow" viewBox="0 0 24 24"><path d="M4 12h15m-6-6 6 6-6 6"/></symbol>
+    <symbol id="external" viewBox="0 0 24 24"><path d="M13 5h6v6m0-6L9 15m8-2v6H5V7h6"/></symbol>
+  </svg>
+</body>
+</html>
